@@ -4,6 +4,7 @@ public class Rabbit extends Dog{
     private String name;
     private int age;
 
+
     private String color;
 
     //Zero parametet constractor
@@ -24,6 +25,12 @@ public class Rabbit extends Dog{
     public void setColor(String color){
         this.color = color;
     }
+
+    @Override
+    public String run(){
+        return "Rabbit can run";
+    }
+
 
     @Override
     public String toString(){

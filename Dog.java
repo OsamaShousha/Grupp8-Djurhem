@@ -3,7 +3,7 @@ package grupp8djurhem;
 public abstract class Dog {
     private String name;
     private int age;
-    
+
 
 
     public Dog(){
@@ -18,34 +18,40 @@ public abstract class Dog {
 
     public void setName(String name){
         if (name != null && !name.equals("")){
-         this.name = name;
+            this.name = name;
         }
-
-        }
-
-        public void setAge(int age){
-           if(age > 0 && age < 14){
-               this.age = age;
-           }
-        }
-
-        public String getName(){
-        return name;
-        }
-
-        public int getAge(){
-        return age;
-        }
-
-
-
-
-        @Override
-        public String toString(){
-         return "Dog has: "+ getName() +" Dog has: " + getAge();
-        }
-
-
 
     }
+
+    public void setAge(int age){
+        if(age > 0 && age < 14){
+            this.age = age;
+        }
+    }
+
+    public String getName(){
+        return name;
+    }
+
+    public int getAge(){
+        return age;
+    }
+
+
+    public String say(){
+        return "Dog say Hahaha";
+    }
+
+    public String run(){
+        return "Dog can run";
+    }
+
+    @Override
+    public String toString(){
+        return "Dog has: "+ getName() +" Dog has: " + getAge();
+    }
+
+
+
+}
 
