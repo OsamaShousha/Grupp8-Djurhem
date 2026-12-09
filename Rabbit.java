@@ -1,0 +1,33 @@
+package grupp8djurhem;
+
+public class Rabbit extends Dog{
+    private String name;
+    private int age;
+
+    private String color;
+
+    //Zero parametet constractor
+    public Rabbit() {
+
+    }
+
+    // thre parametet constractor
+    public Rabbit(String name, int age, String color) {
+        super(name, age);
+        this.color = color;
+    }
+
+    public String getColor(){
+        return color;
+    }
+
+    public void setColor(String color){
+        this.color = color;
+    }
+
+    @Override
+    public String toString(){
+        return "Rabbit has: "+ getName() +" Rabbit has: " + getAge() +"Rabbit has "+ getColor();
+    }
+
+}
