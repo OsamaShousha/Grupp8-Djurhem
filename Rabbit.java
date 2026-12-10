@@ -1,6 +1,6 @@
 package grupp8djurhem;
 
-public class Rabbit extends Dog{
+public class Rabbit extends Animal {
     private String name;
     private int age;
 

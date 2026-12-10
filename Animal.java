@@ -1,17 +1,17 @@
 package grupp8djurhem;
 
-public abstract class Dog {
+public abstract class Animal {
     private String name;
     private int age;
 
 
 
-    public Dog(){
+    public Animal(){
 
     }
 
 
-    public Dog(String name, int age){
+    public Animal(String name, int age){
         this.name = name;
         this.age = age;
     }
