@@ -37,16 +37,16 @@ public abstract class Animal {
         return age;
     }
 
-
-    public String say(){
-        return "Dog say Hahaha";
+    public String say() {
+        return "Animal makes a sound";
     }
+
 
     public abstract String run();
 
     @Override
-    public String toString(){
-        return "Dog has: "+ getName() +" Dog has: " + getAge();
+    public String toString() {
+        return "Name: " + getName() + ", Age: " + getAge();
     }
 
 
