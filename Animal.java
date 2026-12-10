@@ -42,9 +42,7 @@ public abstract class Animal {
         return "Dog say Hahaha";
     }
 
-    public String run(){
-        return "Dog can run";
-    }
+    public abstract String run();
 
     @Override
     public String toString(){
