@@ -1,11 +1,8 @@
 package grupp8djurhem;
 
-public class Cat extends Dog {
-    private String name;
-    private int age;
+public class Cat extends Animal {
 
     private String breed;
-
 
     //Zero parametet constractor
     public Cat() {

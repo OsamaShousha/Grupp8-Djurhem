@@ -1,57 +1,27 @@
 package grupp8djurhem;
 
-public abstract class Dog {
-    private String name;
-    private int age;
+public class Dog extends Animal {
 
-
-
-    public Dog(){
+    public Dog() {
 
     }
 
-
-    public Dog(String name, int age){
-        this.name = name;
-        this.age = age;
+    public Dog(String name, int age) {
+        super(name, age);
     }
 
-    public void setName(String name){
-        if (name != null && !name.equals("")){
-            this.name = name;
-        }
-
+    @Override
+    public String say() {
+        return "Woof!";
     }
 
-    public void setAge(int age){
-        if(age > 0 && age < 14){
-            this.age = age;
-        }
-    }
-
-    public String getName(){
-        return name;
-    }
-
-    public int getAge(){
-        return age;
-    }
-
-
-    public String say(){
-        return "Dog say Hahaha";
-    }
-
-    public String run(){
+    @Override
+    public String run() {
         return "Dog can run";
     }
 
     @Override
-    public String toString(){
-        return "Dog has: "+ getName() +" Dog has: " + getAge();
+    public String toString() {
+        return "Dog has: " + getName() + " Dog has: " + getAge();
     }
-
-
-
 }
-
