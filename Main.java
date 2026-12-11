@@ -9,7 +9,13 @@ public class Main {
         animals.add(new Dog("Rex", 4));
         animals.add(new Cat("Misse", 2, "Bondkatt"));
         animals.add(new Rabbit("Skutt", 1, "Vit"));
-        animals.add(new Dog("Bella", 6));
+
+        System.out.println("\n=== Search test ===");
+
+        Search.searchByName(animals, "Rex");
+        Search.searchByName(animals, "MIS");
+        Search.searchByName(animals, "e");
+        Search.searchByName(animals, "Horse");
 
         for (Animal animal : animals) {
             System.out.println(animal);
