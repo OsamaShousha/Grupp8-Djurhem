@@ -10,22 +10,7 @@ public class Main {
         animals.add(new Cat("Misse", 2, "Bondkatt"));
         animals.add(new Rabbit("Skutt", 1, "Vit"));
 
-        System.out.println("\n=== Search test ===");
-
-        Search.searchByName(animals, "Rex");
-        Search.searchByName(animals, "MIS");
-        Search.searchByName(animals, "e");
-        Search.searchByName(animals, "Horse");
-
-        for (Animal animal : animals) {
-            System.out.println(animal);
-            System.out.println(animal.run());
-        }
-        addAnimal(animals, new Cat("Luna", 3, "Ragdoll"));
-        updateAnimal(animals, 1, "Misse-Bus", 5, "Perser");
-        updateAnimal(animals, 1, "Albert", 25, "Null");
-        removeAnimal(animals, 0);
-        removeAnimal(animals, 1);
+        Menu.start(animals);
     }
     public static void addAnimal(List<Animal> animals, Animal animal) {
         if (animal != null) {
