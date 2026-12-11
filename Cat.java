@@ -25,7 +25,10 @@ public class Cat extends Animal {
             this.breed = breed;
         }
     }
-
+    @Override
+    public String run(){
+        return "cat can run";
+    }
     @Override
     public String toString(){
         return "Cat has: "+ getName() +" Cat has: " + getAge() + "Cat has "+ getBreed();
