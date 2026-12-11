@@ -1,8 +1,8 @@
 package grupp8djurhem;
 
 public abstract class Animal {
-    private String name;
-    private int age;
+    private String name = "Unknown";
+    private int age = 1;
 
 
 
@@ -11,9 +11,9 @@ public abstract class Animal {
     }
 
 
-    public Animal(String name, int age){
-        this.name = name;
-        this.age = age;
+    public Animal(String name, int age) {
+        setName(name);
+        setAge(age);
     }
 
     public void setName(String name){
