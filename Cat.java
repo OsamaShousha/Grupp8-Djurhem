@@ -28,9 +28,8 @@ public class Cat extends Animal {
 
     @Override
     public String run() {
-        return "cat can run";
+        return "Cat sneaks quietly";
     }
-
     @Override
     public String toString(){
         return "Cat has: "+ getName() +" Cat has: " + getAge() + "Cat has "+ getBreed();
