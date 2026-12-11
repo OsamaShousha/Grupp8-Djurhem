@@ -23,7 +23,10 @@ public class Rabbit extends Animal {
         this.color = color;
     }
 
-
+    @Override
+    public String run() {
+        return "Rabbit hops away";
+    }
 
 
     @Override
