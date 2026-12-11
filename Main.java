@@ -23,7 +23,7 @@ public class Main {
         }
         addAnimal(animals, new Cat("Luna", 3, "Ragdoll"));
         updateAnimal(animals, 1, "Misse-Bus", 5, "Perser");
-        updateAnimal(animals, 1, "", 25, "");
+        updateAnimal(animals, 1, "Albert", 25, "Null");
         removeAnimal(animals, 0);
         removeAnimal(animals, 1);
     }
