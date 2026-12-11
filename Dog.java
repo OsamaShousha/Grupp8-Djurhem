@@ -22,6 +22,6 @@ public class Dog extends Animal {
 
     @Override
     public String toString() {
-        return "Dog has: " + getName() + " Dog has: " + getAge();
+        return "Hund: " + getName() + ", Ålder: " + getAge();
     }
 }
