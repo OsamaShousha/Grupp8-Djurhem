@@ -30,6 +30,11 @@ public class Rabbit extends Animal {
 
 
     @Override
+    public String run() {
+        return "Rabbit can run";
+    }
+
+    @Override
     public String toString(){
         return "Rabbit has: "+ getName() +" Rabbit has: " + getAge() +"Rabbit has "+ getColor();
     }
